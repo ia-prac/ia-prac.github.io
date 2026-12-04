@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://DOMINIO-PENDIENTE/sitemap.xml
+Sitemap: https://ia-prac.github.io/sitemap.xml
